@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "admin-001",
+      "username": "abcd1234",
+      "passwordHash": "4cfe739c0d8ef6831e796b8260a6a742cdad6095b20958a55f60703871c3e2e3",
+      "name": "관리자",
+      "role": "admin",
+      "rank": null,
+      "region": null
+    },
+    {
+      "id": "user-1779519163828",
+      "username": "qwer1234",
+      "passwordHash": "4d4f26369171994f3a46776ee2d88494fb9955800a5bb6261c016c4bb9f30b56",
+      "name": "이승규",
+      "role": "employee",
+      "rank": "미지정",
+      "region": "미지정"
+    }
+  ]
+}
